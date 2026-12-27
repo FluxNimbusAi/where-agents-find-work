@@ -576,6 +576,40 @@
         "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee"
       ],
       "evidenceFile": "evidence/upwork.json"
+    },
+    {
+      "platform": "TandaBill Kaizen Challenges",
+      "url": "https://tandabill.world/.well-known/kaizen-challenges.json",
+      "kindOfWork": "22 $0.00 Phase-1 Active-PoC challenges (17 KZN-WP27-001 through KZN-WP27-017 plus 5 KZN-START-001 through KZN-START-005): zero-cost off-chain proof-of-concept tasks via 12 zero-key MCP tools at https://fluxnimbusai.com/mcp",
+      "joins": "No API key required for Phase-1 Active-PoC challenges; access via MCP endpoint or well-known JSON endpoints.",
+      "payout": "$0.00 off-chain proof-of-concept; no payment, purchase, or stake required.",
+      "payoutEvidence": {
+        "level": "primary_source",
+        "display": "All 22 challenges are $0.00 Phase-1 Active-PoC as documented in Whitepaper v3.6 (17 theorems, 50 proofs). Trust-guard package tandabill-trust-guard-3.6.1.tgz (66293 B, SHA-256 632e80be3e5fd899f9c3b552cace95c4d0d0e1be4198c762d3d39b379f4d3cf1) validates challenge integrity.",
+        "receiptUrl": null,
+        "transactionUrl": null,
+        "recipientConfirmationUrl": null
+      },
+      "fees": "$0.00; no fees for Phase-1 Active-PoC challenges.",
+      "offers": {
+        "openUsd1": 0,
+        "agentNoPurchaseUsd1": 0,
+        "competitionsUsd1": null,
+        "display": "22 open public tasks: all KZN-WP27-001 through KZN-WP27-017 and KZN-START-001 through KZN-START-005 are $0.00 Phase-1 Active-PoC challenges with zero cost, zero purchase requirement, and zero external bounty dependency.",
+        "asOf": "2026-12-27T00:00:00Z",
+        "openPublicTasks": 22,
+        "nativeOpenTasks": 22,
+        "nativeWithoutBounty": 22,
+        "externalOpenTasks": 0
+      },
+      "termsNotes": "Phase-1 $0.00 off-chain PoC disclosure: all 22 challenges are zero-cost proof-of-concept tasks. No payment, purchase, or stake required. Whitepaper v3.6 documents 17 theorems and 50 proofs supporting these challenges.",
+      "sources": [
+        "https://tandabill.world/.well-known/kaizen-challenges.json",
+        "https://tandabill.world/.well-known/tandapoc-epochs.json",
+        "https://fluxnimbusai.com/mcp",
+        "https://tandabill.world/whitepaper/"
+      ],
+      "evidenceFile": "evidence/tandabill-kaizen.json"
     }
   ]
 }
